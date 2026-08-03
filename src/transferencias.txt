@@ -1,0 +1,13 @@
+=== MÓDULO DE TRANSFERENCIAS ===
+
+El sistema permite realizar transferencias entre cuentas bancarias.
+
+Opciones disponibles:
+- Transferir dinero.
+- Consultar historial de transferencias.
+ 
+ Reglas del módulo:
+
+- La cuenta origen debe tener saldo suficiente.
+- La cuenta destino debe existir.
+- Cada transferencia genera un comprobante.
