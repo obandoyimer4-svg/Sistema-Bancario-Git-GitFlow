@@ -7,7 +7,7 @@ Funcionalidad:
 - Eliminar clientes.
 
 Estado:
-En desarrollo.
+Aprobado por rama A.
 
 Validación de datos del cliente.
 Verificación de documento duplicado.
