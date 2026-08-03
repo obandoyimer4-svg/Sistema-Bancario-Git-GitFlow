@@ -1,0 +1,21 @@
+=== MÓDULO DE GESTIÓN DE CUENTAS ===
+
+Este módulo permitirá administrar las cuentas bancarias.
+
+Funciones principales:
+- Crear cuenta bancaria.
+- Consultar información de una cuenta.
+- Actualizar datos de una cuenta.
+- Eliminar una cuenta cuando sea necesario.
+
+Datos de la cuenta:
+- Número de cuenta.
+- Tipo de cuenta.
+- Titular.
+- Estado de la cuenta.
+
+Validaciones del módulo:
+
+- Verificar que el número de cuenta no exista.
+- Validar el tipo de cuenta antes de registrarla.
+- Confirmar que el titular esté registrado en el sistema.
