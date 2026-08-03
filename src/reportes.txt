@@ -1,0 +1,14 @@
+=== MÓDULO DE REPORTES ===
+
+Reporte de clientes registrados.
+Reporte de cuentas bancarias.
+Reporte de transferencias realizadas.
+
+El sistema permite consultar la información almacenada para generar reportes administrativos.
+
+Tipos de reportes:
+
+- Reporte general
+- Reporte por cliente
+- Reporte por cuenta
+- Reporte de transferencias
