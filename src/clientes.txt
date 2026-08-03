@@ -1,0 +1,10 @@
+=== MÓDULO DE CLIENTES ===
+
+Funcionalidad:
+- Registrar clientes.
+- Consultar clientes.
+- Actualizar información de clientes.
+- Eliminar clientes.
+
+Estado:
+En desarrollo.
