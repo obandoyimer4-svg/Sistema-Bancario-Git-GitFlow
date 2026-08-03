@@ -1,0 +1,7 @@
+=== MÓDULO DE TRANSFERENCIAS ===
+
+El sistema permite realizar transferencias entre cuentas bancarias.
+
+Opciones disponibles:
+- Transferir dinero.
+- Consultar historial de transferencias.
