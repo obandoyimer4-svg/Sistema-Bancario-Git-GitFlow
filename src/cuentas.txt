@@ -13,3 +13,9 @@ Datos de la cuenta:
 - Tipo de cuenta.
 - Titular.
 - Estado de la cuenta.
+
+Validaciones del módulo:
+
+- Verificar que el número de cuenta no exista.
+- Validar el tipo de cuenta antes de registrarla.
+- Confirmar que el titular esté registrado en el sistema.
