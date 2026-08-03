@@ -8,3 +8,6 @@ Funcionalidad:
 
 Estado:
 En desarrollo.
+
+Validación de datos del cliente.
+Verificación de documento duplicado.
