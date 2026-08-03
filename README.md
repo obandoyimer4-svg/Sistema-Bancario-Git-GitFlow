@@ -2,7 +2,7 @@
 
 Sistema Bancario con gestión de clientes, cuentas y operaciones bancarias completas.
 
-Autor: Tu Nombre
+Autor: Yimmer Obando
 
 ## Versión 1.0.0
 
