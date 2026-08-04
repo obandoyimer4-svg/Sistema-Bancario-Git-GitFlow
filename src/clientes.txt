@@ -7,8 +7,12 @@ Funcionalidad:
 - Eliminar clientes.
 
 Estado:
-En desarrollo.
+
+Aprobado por rama A.
+Aprobado por rama B.
+
 
 Validación de datos del cliente.
 Verificación de documento duplicado.
-Validación: el cliente debe registrar un correo electrónico obligatorio.
+Validación: el cliente debe registrar un correo electrónico y un número de celular obligatorio.
+
